@@ -1,5 +1,9 @@
 package setimaArte;
-
+import java.io.FileWriter;
+import java.io.PrintWriter;
+import java.io.IOException;
+import java.util.Locale;
+import java.nio.charset.StandardCharsets;
 public abstract class SetimaArte {
     public String nome;
     public String data;
@@ -27,6 +31,10 @@ public abstract class SetimaArte {
     
     public void setNome(String nome){
         this.nome = nome;
+    }
+
+    public String getNome() {
+        return this.nome;
     }
 
 }
